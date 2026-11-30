@@ -1,6 +1,26 @@
 {
   "papers": [
     {
+      "short_name": "MoLT",
+      "arxiv_id": "2611.34923",
+      "version": "v1",
+      "title_en": "Mixture-of-Loops Transformer",
+      "title_zh": "混合循环 Transformer",
+      "companies": [
+        "ByteDance"
+      ],
+      "topics": [
+        "循环 Transformer",
+        "注意力机制",
+        "KV 缓存",
+        "推理效率"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.34923v1",
+      "html_snapshot": "docs/papers/2611.34923/index.html",
+      "published_date": "2026-11-25",
+      "published_date_source": "https://arxiv.org/abs/2611.34923v1"
+    },
+    {
       "short_name": "ScientistTwo",
       "arxiv_id": "2609.19644",
       "version": "v1",
